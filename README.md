@@ -1,15 +1,21 @@
 # AFC-ACE Integration
 
 <div align="center">
-
 **Native ACE Pro Support for AFC Multi-Material System**
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Status: Beta](https://img.shields.io/badge/Status-Beta-orange)](https://github.com/mon5termatt/AFC-ACE-Integration)
-[![Klipper](https://img.shields.io/badge/Klipper-Compatible-blue)](https://www.klipper3d.org/)
-
 </div>
 
+
+## Project Archived
+
+This project is being archived, as official AFC support for the Anycubic ACE has now been added.
+
+The official implementation is available here:
+https://github.com/AFCProject/AFC-Klipper-Add-On/pull/879
+
+With ACE support being integrated directly into AFC, maintaining a separate integration is no longer necessary. Thanks to everyone who tested, provided feedback, and helped along the way!
+
+<details>
+<summary>View Original Project Description and Documentation</summary>
 ---
 
 ## 📖 Table of Contents
@@ -363,3 +369,5 @@ All adapted code is clearly attributed and compatible with MIT licensing.
 Made with ❤️ for the AFC community
 
 </div>
+
+</details>
